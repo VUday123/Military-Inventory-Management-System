@@ -1,0 +1,12 @@
+package com.military.management.repository;
+
+import com.military.management.model.Weapon;
+import com.military.management.model.Soldier;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.stereotype.Repository;
+import java.util.List;
+
+@Repository
+public interface WeaponRepository extends JpaRepository<Weapon, Long> {
+    List<Weapon> findBySoldier(Soldier soldier);
+}

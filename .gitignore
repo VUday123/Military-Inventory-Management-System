@@ -1,0 +1,22 @@
+# Ignore generated backend data exports
+backend/ranked-soldiers-export.csv
+
+# Maven and build artifacts
+backend/target/
+
+# Node dependencies and build outputs
+frontend/node_modules/
+frontend/dist/
+
+# Local environment / editor metadata
+.vscode/
+.azure/
+.github/
+.env
+.env.*
+
+# IDE and OS files
+*.iml
+*.log
+.DS_Store
+Thumbs.db

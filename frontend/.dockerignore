@@ -1,0 +1,9 @@
+node_modules
+dist
+*.log
+*.tmp
+*.swp
+*.idea
+.vscode
+.git
+.gitignore
