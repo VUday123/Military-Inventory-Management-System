@@ -2,6 +2,13 @@
 
 A full-stack military logistics and inventory management application with role-based access control, personnel tracking, equipment management, and AI-powered insights.
 
+This repository contains the source code for the backend APIs, the React frontend, and the Docker-based local development setup.
+
+## Repository Notes
+- The project is intended to be committed as source code, configuration, and documentation only.
+- Generated build output, local editor metadata, and environment files are ignored via the repository's .gitignore file.
+- Local Azure helper folders created by VS Code or modernization tooling are not part of the application itself and should not be pushed to Git.
+
 ## Features ✨
 - **Personnel Management**: Track soldiers with rank, unit, and deployment status
 - **Equipment Management**: Manage weapons, grenades, and protective gear per soldier
@@ -84,7 +91,8 @@ The frontend will start on `http://localhost:3000`
 │   │   ├── components/ # Reusable components
 │   │   ├── services/   # API services
 │   │   └── styles.css  # Global styles
-│   └── package.json
+│   ├── package.json
+│   └── vite.config.js
 ├── backend/            # Spring Boot backend
 │   ├── src/main/java/com/military/management/
 │   │   ├── controller/ # REST controllers
@@ -92,8 +100,15 @@ The frontend will start on `http://localhost:3000`
 │   │   ├── repository/ # Data access
 │   │   ├── model/      # JPA entities
 │   │   └── config/     # Configuration
-│   └── pom.xml
-└── docker-compose.yml  # PostgreSQL container
+│   ├── src/test/      # Backend tests
+│   ├── pom.xml
+│   └── Dockerfile
+├── docker-compose.yml  # PostgreSQL container
+├── nginx.conf          # Reverse proxy configuration
+├── QUICKSTART.md       # Fast-start commands
+├── README.md           # Project overview
+├── .gitignore          # Ignored generated/local files
+└── .dockerignore       # Docker ignore rules (if present in subfolders)
 ```
 
 ## Sample Data
